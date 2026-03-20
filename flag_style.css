@@ -1,0 +1,22 @@
+.stripe.top{
+    background-color: #FF9933;
+
+}
+.stripe.middle{
+    background-color: white;
+}
+.stripe.bottom{
+    background-color: RGB(19,136,8);
+}
+#page-title{
+            font-family:Times 'Times New Roman', Times, serif;
+            font-size: 300%;
+}
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 200%
+}
+ul{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 150%;
+}
